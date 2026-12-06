@@ -1,115 +1,31 @@
-# GitHub Badges and Achievements - Quick Guide
+# GitHub Badges and Achievements
 
-## Overview
+A reference for the achievements that appear on a GitHub profile: what each badge is, how it is earned, and how many actions each tier (default, bronze, silver, gold) takes. Where GitHub has never published a threshold, the tables show `(?)` instead of a guess.
 
-GitHub Achievements are special badges displayed on user profiles to recognize specific contributions and activities. By default, achievements are visible to anyone viewing your public profile, but you can disable them in profile settings.
+This is an adaptation of [GitHub-Achievements](https://github.com/drknzz/GitHub-Achievements) by Kamil Jankowski ([drknzz](https://github.com/drknzz)), MIT licence. The [LICENSE](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/LICENSE) keeps both copyright lines (Kamil Jankowski 2022, Dawid Olko 2024). The badge artwork belongs to GitHub, Inc. and is not covered by the MIT licence; see [CREDITS.md](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/CREDITS.md). The project is not affiliated with or endorsed by GitHub.
 
-## Available Achievements
+Live site: [achievements.dawidolko.pl](https://achievements.dawidolko.pl/)
 
-### Starstruck
+## What is in it
 
-Created a repository that has many stars.
+- Every current achievement with the threshold of each tier
+- Step-by-step notes for Quickdraw, YOLO, Galaxy Brain, Pull Shark, Starstruck, Pair Extraordinaire and Public Sponsor
+- Achievements still being tested (Heart On Your Sleeve, Open Sourcerer)
+- Skin-tone variants of Starstruck and Quickdraw
+- Badges no longer earnable: Mars 2020 Contributor and Arctic Code Vault Contributor
+- How tiers and profile highlights work
+- Badge images committed to the repository, so the tables still render if an external host goes away
 
-- Default: 16 stars
-- Bronze: 128 stars
-- Silver: 512 stars
-- Gold: 4096 stars
+## How the site is built
 
-### Quickdraw
+- [`index.md`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/index.md) is the page content; [`README.md`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/README.md) carries the same reference for readers on GitHub.
+- Jekyll on GitHub Pages renders it with the `jekyll-theme-midnight` theme set in [`_config.yml`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/_config.yml) and a custom [`_layouts/default.html`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/_layouts/default.html).
+- The layout takes the page title and description from [`_data/pages.json`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/_data/pages.json), sets a Content-Security-Policy, and can shift heading levels per page.
+- Images used by the site are WebP copies in `assets/site/`; the original PNGs are in `images/` and `assets/badges/`.
+- [`CNAME`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/CNAME) holds `achievements.dawidolko.pl`. There is no GitHub Actions workflow; GitHub Pages builds the Jekyll site from `main`.
+- An accessibility panel (`a11y/`) is included on the page.
 
-Closed an issue or pull request within 5 minutes of opening.
+## Pages
 
-- Default: 1 time
-
-### Pair Extraordinaire
-
-Coauthored commits on merged pull requests.
-
-- Default: 1 pull request
-- Bronze: 10 pull requests
-- Silver: 24 pull requests
-- Gold: 48 pull requests
-
-### Pull Shark
-
-Opened pull requests that have been merged.
-
-- Default: 2 pull requests
-- Bronze: 16 pull requests
-- Silver: 128 pull requests
-- Gold: 1024 pull requests
-
-### Galaxy Brain
-
-Answered discussions and got accepted answers.
-
-- Default: 2 answers
-- Bronze: 8 answers
-- Silver: 16 answers
-- Gold: 32 answers
-
-### YOLO
-
-Merged at least one pull request without code review.
-
-- Default: 1 merge
-
-### Public Sponsor
-
-Sponsored open source contributors through GitHub Sponsors.
-
-- Default: 1 sponsorship
-
-### Heart On Your Sleeve
-
-React to something on GitHub with a heart emoji.
-Status: Being tested
-
-### Open Sourcerer
-
-User had PRs merged in multiple public repositories.
-Status: Being tested
-
-## No Longer Earnable
-
-### Mars 2020 Contributor
-
-Contributed code to repositories used in the Mars 2020 Helicopter Mission.
-
-### Arctic Code Vault Contributor
-
-Contributed code to a repository in the 2020 GitHub Archive Program.
-
-## Highlights Badges
-
-### GitHub Pro
-
-Use GitHub Pro subscription.
-
-### Discussion Answered
-
-Have your reply to a discussion marked as the answer.
-
-### Developer Program Member
-
-Be a registered member of the GitHub Developer Program.
-
-### Security Bug Bounty Hunter
-
-Helped hunting down security vulnerabilities at GitHub Security.
-
-### GitHub Campus Expert
-
-Participate in the GitHub Campus Program.
-
-### Security Advisory Credit
-
-Have your security advisory submitted to the GitHub Advisory Database accepted.
-
-## Skin Tone Variations
-
-Achievements like Starstruck and Quickdraw support different emoji skin tone preferences. You can change your preferred skin tone in appearance settings.
-
-## Configuration
-
-To manage achievement display on your profile, visit your GitHub profile settings.
+- [[FAQ]]
+- [[Support]]
