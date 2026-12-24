@@ -6,7 +6,7 @@ This is an adaptation of [GitHub-Achievements](https://github.com/drknzz/GitHub-
 
 Live site: [achievements.dawidolko.pl](https://achievements.dawidolko.pl/)
 
-## What is in it
+## Features
 
 - Every current achievement with the threshold of each tier
 - Step-by-step notes for Quickdraw, YOLO, Galaxy Brain, Pull Shark, Starstruck, Pair Extraordinaire and Public Sponsor
@@ -16,16 +16,9 @@ Live site: [achievements.dawidolko.pl](https://achievements.dawidolko.pl/)
 - How tiers and profile highlights work
 - Badge images committed to the repository, so the tables still render if an external host goes away
 
-## How the site is built
-
-- [`index.md`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/index.md) is the page content; [`README.md`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/README.md) carries the same reference for readers on GitHub.
-- Jekyll on GitHub Pages renders it with the `jekyll-theme-midnight` theme set in [`_config.yml`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/_config.yml) and a custom [`_layouts/default.html`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/_layouts/default.html).
-- The layout takes the page title and description from [`_data/pages.json`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/_data/pages.json), sets a Content-Security-Policy, and can shift heading levels per page.
-- Images used by the site are WebP copies in `assets/site/`; the original PNGs are in `images/` and `assets/badges/`.
-- [`CNAME`](https://github.com/dawidolko/Github-Badges-Achievements/blob/main/CNAME) holds `achievements.dawidolko.pl`. There is no GitHub Actions workflow; GitHub Pages builds the Jekyll site from `main`.
-- An accessibility panel (`a11y/`) is included on the page.
-
 ## Pages
 
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
 - [[FAQ]]
 - [[Support]]
